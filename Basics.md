@@ -1,5 +1,3 @@
-# Arcyóu Basics
-
 #### Atoms
 An atom in Arcyóu is a *numeric literal* like `3.14`, a *string literal* like `"foobar"`, or a *variable reference* like `my-variable`.
 
