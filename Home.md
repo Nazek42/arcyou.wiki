@@ -1,7 +1,7 @@
 # Arcyóu Wiki Home
 
-[[Basics|Basics]]
+[[Basics]]
 
-[[Functions|Basics]]
+[[Functions]]
 
 [[Special Form Details|Special Form Details]]
