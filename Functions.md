@@ -32,15 +32,9 @@ E.g.:
     (* "foo" 2) -> "foofoo"
     (* 4 (' 1 3)) -> [1, 3, 1, 3, 1, 3, 1, 3]
 
-#### `/` (division / filter)
+#### `/` (division)
 
-If both arguments are numeric: applies floating point division.
-
-If the first argument is a function and the second a list: applies a standard filter function, that is, for the example code below:
-
-    (/ my-function (' 1 3 7 2 9))
-
-Each list element in turn is passed to `my-function`. If it returns a truthy value, the element is included in the final list. If the return value is falsy, it is not.
+Return the first argument divided by the second argument.
 
 #### `#/` (floor division)
 
@@ -52,29 +46,11 @@ E.g.:
 
 would return `1`.
 
-#### `%` (modulo / map / string format)
+#### `%` (modulo / string format)
 
 If both arguments are numeric: applies a modulo operation.
 
 If the first argument is a string: applies string formatting.
-
-If the first argument is a function and the second a list: applies a standard map function, that is, for the example code below:
-
-    (% (F(x)(+ x 3)) (' 1 2 3 4 5))
-
-The `%` function will return `[4, 5, 6, 7, 8]`. It applies its first argument to each of the elements of the list in turn, and compiles the result.
-
-#### `r` (reduce)
-
-This is a functional programming construct which allows you to do things like sum a list or chain exponents. Here's how it works. If you call `r` like so:
-
-    (r * (' 1 2 3 4 5))
-
-Then `r` turns it into:
-
-    (* 1 (* 2 (* 3 (* 4 5))))
-
-which ends up being the product of everything in the list. If you're used to functional programming, this is the reduce you're used to.
 
 #### `d?` (divisibility)
 
