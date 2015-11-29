@@ -188,3 +188,55 @@ would return `12`. Note the 0-indexing!
 #### `^` (exponentiation)
 
 Returns the first argument raised to the power of the second argument.
+
+#### `b>` (bit shift right)
+
+#### `b<` (bit shift left)
+
+#### `1>` (bit shift 1 to right)
+
+#### `1<` (bit shift 1 to left)
+
+#### `b&` (bitwise AND)
+
+#### `b|` (bitwise OR)
+
+#### `b^` (bitwise XOR)
+
+#### `~` (bitwise NOT)
+
+#### `l?` (list type check)
+
+#### `s?` (string type check)
+
+#### `#?` (int type check)
+
+#### `.?` (float type check)
+
+#### `n?` (numeric type check)
+
+`(n? thing)` is equivalent to `(| (#? thing) (.? thing))`.
+
+#### `zz` (sleep for seconds)
+
+Direct wrapper around Python's `time.sleep`.
+
+#### `st` (string format time)
+
+Direct wrapper around Python's `time.strftime`.
+
+#### `z` (zip)
+
+#### `t` (transpose)
+
+#### `lc` (lowercase)
+
+#### `uc` (uppercase)
+
+#### `E` (containment)
+
+`(E thing list)` is equivalent to `thing in list` in Python. The name was inspired by the mathematical notation for set membership, `∈` (U+2208).
+
+#### `v` (string split)
+
+Takes one optional argument, the delimiter on which to split. By default, it is a space.
