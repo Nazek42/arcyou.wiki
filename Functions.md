@@ -185,3 +185,6 @@ E.g.:
 
 would return `12`. Note the 0-indexing!
 
+#### `^` (exponentiation)
+
+Returns the first argument raised to the power of the second argument.
