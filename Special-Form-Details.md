@@ -44,7 +44,7 @@ Returns its arguments as a list without evaluating them. Can be used as a list c
 
 ##### Named functions
 
-Named functions can be implemented by combining the `:` and `F` special forms. For example, this snippet defines a named function `+3` which adds 1 to its argument:
+Named functions can be implemented by combining the `:` and `F` special forms. For example, this snippet defines a named function `+3` which adds 3 to its argument:
 
     (: +3 (F(x)
       (+ x 3)))
