@@ -203,7 +203,7 @@ Direct wrapper around Python's `time.strftime`.
 
 #### `z` (zip)
 
-#### `t` (transpose)
+#### `tx` (transpose)
 
 #### `lc` (lowercase)
 
